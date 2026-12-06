@@ -87,4 +87,7 @@ Durante o desenvolvimento deste projeto, pratiquei conceitos importantes de:
 - Organização e separação de responsabilidades.
 
 ## 👨‍💻 Autor
-Desenvolvido como projeto prático de aprendizado em Python e desenvolvimento de sistemas.
+Desenvolvido por **Yeslei Cavalcante Ferreira**.
+
+- **GitHub:** [@yesleix7](https://github.com/yesleix7)
+- **LinkedIn:** [Yeslei Cavalcante Ferreira](https://www.linkedin.com/in/yeslei-cavalcante-898837446/)
