@@ -1,0 +1,90 @@
+# 📦 Sistema de Estoque
+
+Sistema de gerenciamento de estoque desenvolvido em Python, utilizando Programação Orientada a Objetos (POO) e banco de dados SQLite.
+
+O projeto permite gerenciar produtos e clientes por meio de uma interface interativa no terminal, com armazenamento persistente dos dados.
+
+## 🚀 Funcionalidades
+
+### Produtos
+- Cadastro de produtos.
+- Listagem de produtos cadastrados.
+- Busca de produtos.
+- Atualização de produtos.
+- Entrada e saída de mercadorias.
+- Remoção de produtos.
+- Cálculo do valor total do estoque.
+
+### Clientes
+- Cadastro de clientes.
+- Listagem de clientes.
+- Busca de clientes.
+- Atualização de dados.
+- Remoção de clientes.
+- Validação de CPF, e-mail e telefone.
+
+## 🛠️ Tecnologias utilizadas
+
+- **Python** — linguagem principal.
+- **SQLite** — armazenamento e gerenciamento dos dados.
+- **Rich** — estilização da interface no terminal.
+- **Emoji** — utilização de emojis na interface.
+- **POO** — organização do código por classes e responsabilidades.
+
+## 📁 Estrutura do projeto
+
+```text
+Sistema-de-Estoque/
+│
+├── main.py
+├── banco.py
+├── produto.py
+├── estoque.py
+├── cliente.py
+├── gerenciador_clientes.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Como executar
+
+**1. Clone o repositório**
+
+```bash
+git clone URL_DO_REPOSITORIO
+```
+
+**2. Entre na pasta do projeto**
+
+```bash
+cd Sistema-de-Estoque
+```
+
+**3. Instale as dependências**
+
+```bash
+pip install -r requirements.txt
+```
+
+**4. Execute o sistema**
+
+```bash
+python main.py
+```
+
+O banco de dados SQLite será criado automaticamente quando o sistema for iniciado, caso ainda não exista.
+
+## 📚 Aprendizados
+
+Durante o desenvolvimento deste projeto, pratiquei conceitos importantes de:
+
+- Programação Orientada a Objetos.
+- Modularização de código.
+- Manipulação de banco de dados com SQLite.
+- Operações CRUD.
+- Validação e tratamento de exceções.
+- Organização e separação de responsabilidades.
+
+## 👨‍💻 Autor
+Desenvolvido como projeto prático de aprendizado em Python e desenvolvimento de sistemas.
