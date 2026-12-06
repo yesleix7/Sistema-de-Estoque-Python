@@ -42,6 +42,7 @@ Sistema-de-Estoque/
 ├── estoque.py
 ├── cliente.py
 ├── gerenciador_clientes.py
+├── dados_teste.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -52,13 +53,13 @@ Sistema-de-Estoque/
 **1. Clone o repositório**
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/yesleix7/Sistema-de-Estoque-Python.git
 ```
 
 **2. Entre na pasta do projeto**
 
 ```bash
-cd Sistema-de-Estoque
+cd Sistema-de-Estoque-Python
 ```
 
 **3. Instale as dependências**
@@ -87,6 +88,7 @@ Durante o desenvolvimento deste projeto, pratiquei conceitos importantes de:
 - Organização e separação de responsabilidades.
 
 ## 👨‍💻 Autor
+
 Desenvolvido por **Yeslei Cavalcante Ferreira**.
 
 - **GitHub:** [@yesleix7](https://github.com/yesleix7)
