@@ -1,0 +1,12 @@
+
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+backup_segurança
+backup_seguranca
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
